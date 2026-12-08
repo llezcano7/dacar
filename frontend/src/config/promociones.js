@@ -3,7 +3,7 @@ import { hoyISO } from "../config/tarifas";
 // desde / hasta inclusive; null = sin límite.
 // aplica: { cats: [...], autos: [...] }. Si se omite, aplica a toda la flota.
 export const promociones = [
-  { id: "pago-anticipado", nombre: "Pago anticipado", descuento: 20, desde: null, hasta: null },
+  { id: "pago-anticipado", descuento: 20, desde: null, hasta: null },
   // Ejemplo con fechas y categoría:
   // { id: "black-friday", nombre: "Black Friday", descuento: 30, desde: "2026-11-24", hasta: "2026-11-30", aplica: { cats: ["medianos"] } },
 ];

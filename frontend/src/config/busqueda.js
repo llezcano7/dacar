@@ -5,7 +5,7 @@ export const LUGARES = [
   "Centro de Bariloche",
   "San Martin de los Andes",
   "Calafate",
-  "Usuhaia",
+  "Ushuaia",
   "Otros destinos",
   
 ];
