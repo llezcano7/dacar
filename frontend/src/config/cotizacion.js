@@ -78,10 +78,10 @@ export const mensajeWhatsapp = (auto, b, accion = "contratar", detalle = null) =
   const base = `Hola! Quiero ${accion} el ${auto.modelo} (o similar).`;
   if (!b) return base;
   const reserva = `${base} Retiro: ${b.lugarRetiro}, ${b.retiro}. Devolución: ${b.lugarDevolucion}, ${b.devolucion} por (${duracion(b)}).`;
-  if (!detalle || detalle.renglones.length === 0) return reserva;
+  if (!detalle) return reserva;
 
-  const lista = detalle.renglones
-    .map((r) => `${etiquetaRenglon(r)} ${precio(r.monto)}`)
-    .join(", ");
-  return `${reserva} Adicionales: ${lista}. Total estimado: ${precio(detalle.total)}.`;
+  const adicionales = detalle.renglones.length > 0
+    ? ` Adicionales: ${detalle.renglones.map((r) => `${etiquetaRenglon(r)} ${precio(r.monto)}`).join(", ")}.`
+    : "";
+  return `${reserva}${adicionales} Total estimado: ${precio(detalle.total)}.`;
 };
