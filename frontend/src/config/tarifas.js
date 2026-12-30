@@ -3,15 +3,15 @@
 export const tarifas = {
   economicos: [
     { desde: "2000-01-01", precioDia: 77350 },
-    { desde: "2026-12-24", precioDia: 76500 },
+    { desde: "2026-12-24", precioDia: 92500 },
   ],
   medianos: [
     { desde: "2000-01-01", precioDia: 90350 },
-    { desde: "2026-12-24", precioDia: 89700 },
+    { desde: "2026-12-24", precioDia: 108500 },
   ],
   grandes: [
     { desde: "2000-01-01", precioDia: 130000 },
-    { desde: "2026-12-24", precioDia: 144650 },
+    { desde: "2026-12-24", precioDia: 175000 },
   ],
 };
 
